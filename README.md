@@ -162,4 +162,6 @@ Full output: [`results/query_results.txt`](results/query_results.txt).
 
 ## Author
 
-<Your Name>, <group>, <university>, 2026
+Shyryn Seitzhan, 230101069, SDU University, 2026
+
+Faiz i Rusya tut toje byli)))
