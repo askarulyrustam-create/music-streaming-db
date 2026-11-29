@@ -1,0 +1,257 @@
+ tracks | users | listens 
+--------+-------+---------
+     29 |    11 |     212
+(1 row)
+
+        title        | duration_sec | duration 
+---------------------+--------------+----------
+ Freddie Freeloader  |          586 | 9:46
+ So What             |          562 | 9:22
+ Stan                |          404 | 6:44
+ Get Lucky           |          369 | 6:09
+ Bohemian Rhapsody   |          355 | 5:55
+ Sing for the Moment |          339 | 5:39
+ Instant Crush       |          337 | 5:37
+ Blue in Green       |          337 | 5:37
+ One More Time       |          320 | 5:20
+(9 rows)
+
+  country   
+------------
+ France
+ Germany
+ Japan
+ Kazakhstan
+ Russia
+ USA
+(6 rows)
+
+ total_plays | active_users | tracks_played | hours_listened | avg_seconds_per_play |     first_play      |      last_play      
+-------------+--------------+---------------+----------------+----------------------+---------------------+---------------------
+         212 |           10 |            26 |           13.3 |                  226 | 2026-09-01 05:04:48 | 2026-11-28 22:48:50
+(1 row)
+
+        track         |   artist   |          album          | plays 
+----------------------+------------+-------------------------+-------
+ Someone Like You     | Adele      | 21                      |    18
+ Bohemian Rhapsody    | Queen      | A Night at the Opera    |    17
+ Get Lucky            | Daft Punk  | Random Access Memories  |    17
+ Blinding Lights      | The Weeknd | After Hours             |    13
+ One More Time        | Daft Punk  | Discovery               |    13
+ The Real Slim Shady  | Eminem     | The Marshall Mathers LP |    13
+ We Are the Champions | Queen      | News of the World       |    13
+ Rolling in the Deep  | Adele      | 21                      |    11
+ Hello                | Adele      | 25                      |    10
+ Love of My Life      | Queen      | A Night at the Opera    |     9
+(10 rows)
+
+     artist     | plays | unique_listeners | hours 
+----------------+-------+------------------+-------
+ Daft Punk      |    49 |                5 |  3.49
+ Adele          |    45 |                5 |  2.73
+ Queen          |    48 |                4 |  2.58
+ Eminem         |    29 |                3 |  1.87
+ The Weeknd     |    23 |                3 |  1.20
+ Miles Davis    |     7 |                1 |  0.94
+ Kendrick Lamar |    11 |                3 |  0.47
+(7 rows)
+
+   genre    | plays 
+------------+-------
+ Electronic |    49
+ Rock       |    48
+ Pop        |    45
+ Hip-Hop    |    40
+(4 rows)
+
+       track        |    album     
+--------------------+--------------
+ Blue in Green      | Kind of Blue
+ When We Were Young | 25
+ Freddie Freeloader | Kind of Blue
+(3 rows)
+
+   username   | subscription | plays | segment  
+--------------+--------------+-------+----------
+ aidos_k      | premium      |    36 | heavy
+ john_d       | premium      |    28 | heavy
+ madina_s     | premium      |    27 | heavy
+ alina_r      | premium      |    25 | heavy
+ lukas_m      | premium      |    22 | regular
+ timur_b      | free         |    20 | regular
+ emily_w      | free         |    19 | regular
+ yuki_t       | free         |    15 | regular
+ ivan_p       | free         |    12 | regular
+ sofia_g      | premium      |     8 | casual
+ new_listener | free         |     0 | inactive
+(11 rows)
+
+        track         | plays 
+----------------------+-------
+ Someone Like You     |    18
+ Get Lucky            |    17
+ Bohemian Rhapsody    |    17
+ The Real Slim Shady  |    13
+ We Are the Champions |    13
+ One More Time        |    13
+ Blinding Lights      |    13
+ Rolling in the Deep  |    11
+ Hello                |    10
+ Love of My Life      |     9
+ Without Me           |     9
+(11 rows)
+
+ username |  country   
+----------+------------
+ ivan_p   | Russia
+ john_d   | USA
+ lukas_m  | Germany
+ timur_b  | Kazakhstan
+(4 rows)
+
+          album          |    longest_track     | duration_sec 
+-------------------------+----------------------+--------------
+ Kind of Blue            | Freddie Freeloader   |          586
+ The Marshall Mathers LP | Stan                 |          404
+ Random Access Memories  | Get Lucky            |          369
+ A Night at the Opera    | Bohemian Rhapsody    |          355
+ The Eminem Show         | Sing for the Moment  |          339
+ Discovery               | One More Time        |          320
+ 25                      | Hello                |          295
+ 21                      | Someone Like You     |          285
+ After Hours             | In Your Eyes         |          237
+ Dawn FM                 | Out of Time          |          214
+ DAMN.                   | LOVE.                |          213
+ News of the World       | We Are the Champions |          179
+(12 rows)
+
+     artist     | plays | skips | skip_rate_pct | full_play_pct 
+----------------+-------+-------+---------------+---------------
+ Daft Punk      |    49 |     8 |          16.3 |          67.3
+ Queen          |    48 |     7 |          14.6 |          66.7
+ Miles Davis    |     7 |     1 |          14.3 |          85.7
+ Eminem         |    29 |     4 |          13.8 |          58.6
+ Adele          |    45 |     6 |          13.3 |          68.9
+ Kendrick Lamar |    11 |     1 |           9.1 |          63.6
+ The Weeknd     |    23 |     1 |           4.3 |          78.3
+(7 rows)
+
+     time_of_day      | plays 
+----------------------+-------
+ 1. morning (06-11)   |    55
+ 2. afternoon (12-17) |    50
+ 3. evening (18-23)   |    85
+ 4. night (00-05)     |    22
+(4 rows)
+
+    country     
+----------------
+ Canada
+ France
+ Germany
+ Japan
+ Kazakhstan
+ Russia
+ USA
+ United Kingdom
+(8 rows)
+
+ username 
+----------
+ alina_r
+ sofia_g
+ yuki_t
+(3 rows)
+
+ username 
+----------
+ alina_r
+ emily_w
+ madina_s
+ sofia_g
+ yuki_t
+(5 rows)
+
+              track               |     artist     | plays | row_num | rnk | dense_rnk 
+----------------------------------+----------------+-------+---------+-----+-----------
+ Someone Like You                 | Adele          |    18 |       1 |   1 |         1
+ Bohemian Rhapsody                | Queen          |    17 |       2 |   2 |         2
+ Get Lucky                        | Daft Punk      |    17 |       3 |   2 |         2
+ Blinding Lights                  | The Weeknd     |    13 |       4 |   4 |         3
+ One More Time                    | Daft Punk      |    13 |       5 |   4 |         3
+ The Real Slim Shady              | Eminem         |    13 |       6 |   4 |         3
+ We Are the Champions             | Queen          |    13 |       7 |   4 |         3
+ Rolling in the Deep              | Adele          |    11 |       8 |   8 |         4
+ Hello                            | Adele          |    10 |       9 |   9 |         5
+ Love of My Life                  | Queen          |     9 |      10 |  10 |         6
+ Without Me                       | Eminem         |     9 |      11 |  10 |         6
+ Digital Love                     | Daft Punk      |     7 |      12 |  12 |         7
+ Harder, Better, Faster, Stronger | Daft Punk      |     7 |      13 |  12 |         7
+ So What                          | Miles Davis    |     7 |      14 |  12 |         7
+ Set Fire to the Rain             | Adele          |     6 |      15 |  15 |         8
+ HUMBLE.                          | Kendrick Lamar |     5 |      16 |  16 |         9
+ Instant Crush                    | Daft Punk      |     5 |      17 |  16 |         9
+ We Will Rock You                 | Queen          |     5 |      18 |  16 |         9
+ In Your Eyes                     | The Weeknd     |     4 |      19 |  19 |        10
+ Save Your Tears                  | The Weeknd     |     4 |      20 |  19 |        10
+ Sing for the Moment              | Eminem         |     4 |      21 |  19 |        10
+ You're My Best Friend            | Queen          |     4 |      22 |  19 |        10
+ DNA.                             | Kendrick Lamar |     3 |      23 |  23 |        11
+ LOVE.                            | Kendrick Lamar |     3 |      24 |  23 |        11
+ Stan                             | Eminem         |     3 |      25 |  23 |        11
+ Out of Time                      | The Weeknd     |     2 |      26 |  26 |        12
+(26 rows)
+
+   genre    | position |        track         |   artist    | plays 
+------------+----------+----------------------+-------------+-------
+ Electronic |        1 | Get Lucky            | Daft Punk   |    17
+ Electronic |        2 | One More Time        | Daft Punk   |    13
+ Hip-Hop    |        1 | The Real Slim Shady  | Eminem      |    13
+ Hip-Hop    |        2 | Without Me           | Eminem      |     9
+ Jazz       |        1 | So What              | Miles Davis |     7
+ Pop        |        1 | Someone Like You     | Adele       |    18
+ Pop        |        2 | Rolling in the Deep  | Adele       |    11
+ R&B        |        1 | Blinding Lights      | The Weeknd  |    13
+ R&B        |        2 | In Your Eyes         | The Weeknd  |     4
+ Rock       |        1 | Bohemian Rhapsody    | Queen       |    17
+ Rock       |        2 | We Are the Champions | Queen       |    13
+(11 rows)
+
+ username | favourite_artist | plays 
+----------+------------------+-------
+ aidos_k  | Eminem           |    21
+ alina_r  | Daft Punk        |    17
+ emily_w  | The Weeknd       |    11
+ ivan_p   | Queen            |    12
+ john_d   | Queen            |    11
+ lukas_m  | Daft Punk        |    12
+ madina_s | Adele            |    18
+ sofia_g  | Adele            |     4
+ sofia_g  | Daft Punk        |     4
+ timur_b  | Queen            |    15
+ yuki_t   | Adele            |     7
+(11 rows)
+
+ week_start | plays | running_total | change_vs_prev_week 
+------------+-------+---------------+---------------------
+ 2026-08-31 |    12 |            12 |                    
+ 2026-09-07 |     9 |            21 |                  -3
+ 2026-09-14 |    19 |            40 |                  10
+ 2026-09-21 |    16 |            56 |                  -3
+ 2026-09-28 |     6 |            62 |                 -10
+ 2026-10-05 |    14 |            76 |                   8
+ 2026-10-12 |    19 |            95 |                   5
+ 2026-10-19 |    21 |           116 |                   2
+ 2026-10-26 |    13 |           129 |                  -8
+ 2026-11-02 |    15 |           144 |                   2
+ 2026-11-09 |    19 |           163 |                   4
+ 2026-11-16 |    21 |           184 |                   2
+ 2026-11-23 |    28 |           212 |                   7
+(13 rows)
+
+ subscription | users | plays | plays_per_user | skip_rate_pct 
+--------------+-------+-------+----------------+---------------
+ free         |     5 |    66 |           13.2 |          15.2
+ premium      |     6 |   146 |           24.3 |          12.3
+(2 rows)
+
